@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(
+        135deg,
+        hsl(202, 100%, 50%),
+        #ffb700
+    );
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color:white;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: white;
+    text-decoration: solid;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:flex-start;
+    text-align:center;
+}
+
+.container .time{
+    font-size: 50px;
+    color:lightgray;
+}
+
+.container .date{
+    font-size: 20px;
+    color:lightgray;
+}
